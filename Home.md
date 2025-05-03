@@ -1,1 +1,18 @@
-Welcome to the codeSphere wiki!
+# 🧠 CodeSphere
+
+Welcome to **CodeSphere**, a community-focused platform where developers can build in public, track their progress, and stay motivated. It features a social and builder-centric dashboard with streak counters, project tracking, friend feeds, and more.
+
+This is a work-in-progress so feel free to follow along or contribute!
+
+---
+
+## 📦 Tech Stack
+
+| Name | Usage | 
+| :--- | :--- | 
+| Next.js 15 (App router) | Client Application |
+| React Query | State synchronization |
+| Supabase | Auth & backend |
+| Tailwind CSS | Styling | 
+
+---
