@@ -51,21 +51,10 @@ NEXT_PUBLIC_SUPABASE_URL=your_supabase_url_from_step_3
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key_from_step_3
 NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=your_service_role_key_from_step_3
 ```
-### 5. Run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Auth Setup
+### 5. Auth Setup
 #### To enable Google Auth:
 1. Go to your Supabase project
 2. Under Authentication > Providers, enable Google
@@ -74,7 +63,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 
 
-### Supabase Auth Local Setup
+#### Supabase Auth Local Setup
 Our current setup supports login via GitHub or Google
 
 Of the two, GitHub is the simplest to setup
@@ -108,11 +97,14 @@ supabase stop
 supabase start
 ```
 
-And then start the client app with:
+### 6. Run the development server:
+
 ```bash
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
-
-When you click Login in the navbar now, you should be redirected to GitHub to authenticate. After which you can verify that a user has been created by visiting the Supabase dashboard at `localhost:54323` in your browser.
-
-Select "Table Editor" from the left sidebar, choose the auth schema from the dropdown on the Table Editor screen, and select `users` from the list of tables. You should see a user has been created with the email you use for GitHub
