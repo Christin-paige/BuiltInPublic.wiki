@@ -2,4 +2,4 @@
 
 ## Getting Started
 * [[Environment Setup|Environment]]
-* [[Auth Setup|Auth]]
+* [[Working with Supabase and React Query|ReactQueryAndSupabase]]
