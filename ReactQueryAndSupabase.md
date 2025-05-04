@@ -5,7 +5,8 @@
 The architecture of the client application consists of the following layers:
   1. Infrastructure - a handful of functions to create and return Supabase client instances.
   2. Repository - classes containing methods to perform CRUD operations for a given domain (User Profiles, Projects, etc.)
-  3. Query - the React Query (RQ) provider, and custom hooks that use RQ query and mutation hooks to interact with repositories and handle business logic.
+  3. Use Case - classes containing methods to perform business logic for a given domain (User Profiles, Projects, etc.)
+  3. Query - the React Query (RQ) provider, and custom hooks that use RQ query and mutation hooks to interact with Use Cases.
   4. Presentation - components that use the query hooks to render data and handle user interactions.
 
 ### Infrastructure Layer
@@ -89,6 +90,10 @@ class UserProfileRepository implements Repository<UserProfile> {
   }
 }
 ```
+
+### Use Cases
+ 3. Use Case - classes containing methods to perform business logic for a given domain (User Profiles, Projects, etc.)
+
 ### Query Layer
 The React Query (RQ) provider, and custom hooks that use RQ query and mutation hooks to interact with repositories and handle business logic.
 
