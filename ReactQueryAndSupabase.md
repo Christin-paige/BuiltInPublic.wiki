@@ -9,6 +9,8 @@ The architecture of the client application consists of the following layers:
   3. Query - the React Query (RQ) provider, and custom hooks that use RQ query and mutation hooks to interact with Use Cases.
   4. Presentation - components that use the query hooks to render data and handle user interactions.
 
+### _NOTE: the code examples below are merely illustrative and should not be used as-is._
+
 ### Infrastructure Layer
 Functions to create and return Supabase client instances. These are split into server and client-side instances, with the server-side instances having two variations:
 - standard client, which observes RLS policies, using the anon key
@@ -94,8 +96,63 @@ class UserProfileRepository implements Repository<UserProfile> {
 ### Use Cases
  3. Use Case - classes containing methods to perform business logic for a given domain (User Profiles, Projects, etc.)
 
+ The demo code below shows an example Use Case for creating a user
+
+ ```typescript
+ import { UserProfileRepository } from './repositories/UserProfileRepository'
+
+ export class CreateUserUseCase {
+   constructor(
+     private readonly userProfileRepository: UserProfileRepository
+   ) {}
+
+   async execute(email: string, password: string) {
+     // Email validation regex pattern
+     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+     // Validate email format
+     if (!emailPattern.test(email)) {
+       throw new Error('Invalid email format')
+     }
+
+     try {
+       // Create user profile using repository
+       const newUser = await this.userProfileRepository.create({
+         email,
+         password,
+         // Add any other required user fields
+       })
+
+       return newUser
+     } catch (error) {
+       // Handle specific error cases
+       if (error instanceof Error) {
+         throw new Error(`Failed to create user: ${error.message}`)
+       }
+       throw error
+     }
+   }
+ }
+ ```
+
 ### Query Layer
 The React Query (RQ) provider, and custom hooks that use RQ query and mutation hooks to interact with repositories and handle business logic.
+
+```typescript
+export function useCreateUser() {
+  const queryClient = useQueryClient();
+  const supabase = createClient();
+  const repository = new UserProfileRepository(supabase);
+  const useCase = new CreateUserUseCase(repository);
+
+  return useMutation({
+    mutationFn: (newUser: Partial<User>) => useCase.execute(newUser),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: userKeys.lists() });
+    },
+  });
+}
+```
 
 ### Presentation Layer
 Components that use the query hooks to render data and handle user interactions.
