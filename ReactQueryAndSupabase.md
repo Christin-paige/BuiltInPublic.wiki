@@ -41,7 +41,7 @@ import { UserProfile, Database } from '@/supabase/supabase.types.ts';
 class UserProfileRepository implements Repository<UserProfile> {
   constructor(private supabase: SupabaseClient<Database>) {}
 
-  async getById(id: string): Promise<User | null> {
+  async getById(id: string): Promise<UserProfile | null> {
     const { data, error } = await this.supabase
       .from('users')
       .select('*')
@@ -52,7 +52,7 @@ class UserProfileRepository implements Repository<UserProfile> {
     return data;
   }
 
-  async getAll(): Promise<User[]> {
+  async getAll(): Promise<UserProfile[]> {
     const { data, error } = await this.supabase
       .from('users')
       .select('*');
@@ -61,7 +61,7 @@ class UserProfileRepository implements Repository<UserProfile> {
     return data;
   }
 
-  async create(data: Partial<User>): Promise<User> {
+  async create(data: Partial<UserProfile>): Promise<User> {
     const { data: createdUser, error } = await this.supabase
       .from('users')
       .insert(data)
@@ -71,7 +71,7 @@ class UserProfileRepository implements Repository<UserProfile> {
     return createdUser;
   }
 
-  async update(id: string, data: Partial<User>): Promise<User> {
+  async update(id: string, data: Partial<UserProfile>): Promise<User> {
     const { data: updatedUser, error } = await this.supabase
       .from('users')
       .update(data)
