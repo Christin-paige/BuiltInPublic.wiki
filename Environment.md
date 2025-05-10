@@ -24,6 +24,13 @@ With the Supabase CLI and Docker setup, open a terminal and navigate to the root
 supabase start
 ```
 
+***Windows Users:***
+If you are using Docker with WSL2, you may encounter an error starting Supabase with the vector service (related to logging). To avoid this, you can exlude it when starting Supabase since it's not necessary buy running:
+```bash
+supabase start --exclude vector
+```
+This will skip the vector logging container, which is not compatible with Docker's socket on Windows/WSL2.
+
 It will take a little time for Supabase to download the required Docker containers on the first run. When it's finished you should see an output like this:
 
 ```bash
