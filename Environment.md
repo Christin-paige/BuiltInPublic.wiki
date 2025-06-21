@@ -59,7 +59,8 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key_from_step_3
 NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=your_service_role_key_from_step_3
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
+- Open [http://localhost:54323](http://localhost:54323) with your browser to view the Supabase Dashboard.
 
 ### 5. Seeding Database
 - To seed the database using npm, run:
