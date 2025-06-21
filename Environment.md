@@ -129,3 +129,7 @@ pnpm dev
 # or
 bun dev
 ```
+
+Visiting the login page will allow you to authenticate with GitHub once you've set everything up. After which, you can verify that a user has been created by visiting the Supabase dashboard at `localhost:54323` in your browser.
+
+Select "Table Editor" from the left sidebar, choose the auth schema from the dropdown on the Table Editor screen, and select `users` from the list of tables. You should see that a user has been created with the email you use for GitHub
