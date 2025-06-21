@@ -16,3 +16,12 @@ This is a work-in-progress so feel free to follow along or contribute!
 | Tailwind CSS | Styling | 
 
 ---
+
+## ✅ Features So Far
+
+- 🔐 Google OAuth login using Supabase Auth
+- 🚪 Logout functionality with redirect to landing page
+- 🧠 Supabase client/server utility setup
+- 🧭 Smart Navbar for login/logout states
+- 🔄 Middleware to handle session syncing
+- 🧩 Modular dashboard layout with multiple components
