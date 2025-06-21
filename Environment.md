@@ -67,7 +67,9 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 npm run db:setup
 ```
 - For yarn, run:
+```bash
 yarn db:setup
+```
 
 #### This step is crucial for seeing data and signing in as a test user.
 - To sign in as a test user the testing emails are numbered 1-4: builtinpublicdevs+testuser1@gmail.com
