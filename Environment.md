@@ -61,13 +61,23 @@ NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=your_service_role_key_from_step_3
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-### 5. Auth Setup
+### 5. Seeding Database
+- To seed the database using npm, run:
+```bash
+npm run db:setup
+```
+- For yarn, run:
+yarn db:setup
+
+#### This step is crucial for seeing data and signing in as a test user.
+- To sign in as a test user the testing emails are in this format:
+
+### 6. Auth Setup
 #### To enable Google Auth:
 1. Go to your Supabase project
 2. Under Authentication > Providers, enable Google
 3. Add your credentials (Client ID & Secret from Google Cloud Console)
 4. Set redirectTo in the supabase.auth.signInWithOAuth() to call your app URL
-
 
 
 #### Supabase Auth Local Setup
@@ -104,7 +114,7 @@ supabase stop
 supabase start
 ```
 
-### 6. Run the development server:
+### 7. Run the development server:
 
 ```bash
 npm run dev
