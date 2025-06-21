@@ -70,7 +70,9 @@ npm run db:setup
 yarn db:setup
 
 #### This step is crucial for seeing data and signing in as a test user.
-- To sign in as a test user the testing emails are in this format:
+- To sign in as a test user the testing emails are numbered 1-4: builtinpublicdevs+testuser1@gmail.com
+- The password for each is: builtinpublic123
+- Use these test users to try out your code and visualize it.
 
 ### 6. Auth Setup
 #### To enable Google Auth:
