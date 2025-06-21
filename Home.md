@@ -25,3 +25,12 @@ This is a work-in-progress so feel free to follow along or contribute!
 - 🧭 Smart Navbar for login/logout states
 - 🔄 Middleware to handle session syncing
 - 🧩 Modular dashboard layout with multiple components
+
+---
+
+## What's Next
+
+- Dashboard logic for each section (profile page, friends' projects, user's projects, streak counter...)
+- User avatars in the navbar (from Google)
+- Sign-in without Google option
+- Help/FAQ section
