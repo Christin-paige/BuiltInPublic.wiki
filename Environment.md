@@ -4,7 +4,7 @@
 
 ```bash
 git clone https://github.com/Christin-paige/BuiltInPublic.git
-cd builtinpublic
+cd BuiltInPublic
 ```
 ### 2. Install dependencies 
 
