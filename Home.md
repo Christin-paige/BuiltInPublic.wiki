@@ -4,7 +4,7 @@ Welcome to **BuiltInPublic**, a community-focused platform where developers can 
 
 This is a work-in-progress, so feel free to follow along or contribute!
 ---
-### 🤝 Click [Here](https://github.com/Christin-paige/BuiltInPublic/blob/development/CONTRIBUTORS.md) to Learn How to Contribute! 
+### 🤝 Click [[Here|Contributors]] to Learn How to Contribute! 
 
 ---
 
