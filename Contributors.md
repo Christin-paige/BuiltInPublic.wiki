@@ -8,12 +8,13 @@ Whether you're submitting a bug fix, feature, documentation improvement, or help
 
 ## 🚀 How to Get Started
 
-1. Checkout the [Environment Page](https://github.com/Christin-paige/BuiltInPublic/wiki/Environment) to set up the dev environment
-2. **Create a new branch** (`git checkout -b my-branch`)
-3. **Make your changes**
-4. **Commit with clear messages**
-5. **Push to your branch**
-6. **Submit a pull request to the `development` branch**
+1. **Checkout the [Environment Page](https://github.com/Christin-paige/BuiltInPublic/wiki/Environment) to set up the dev environment**
+2. **Also read over how to use React Query & Supabase [[Here|ReactQueryAndSupabase]]**
+3. **Create a new branch** (`git checkout -b my-branch`)
+4. **Make your changes**
+5. **Commit with clear messages**
+6. **Push to your branch**
+7. **Submit a pull request to the `development` branch**
 
 Keep your PR focused and descriptive. If you're fixing a bug or adding a feature, include context so we understand what you're solving.
 
