@@ -73,8 +73,8 @@ yarn db:setup
 ```
 
 #### This step is crucial for seeing data and signing in as a test user.
-- To sign in as a test user the testing emails are numbered 1-4: codespheredevs+testuser1@gmail.com
-- The password for each is: codesphere123
+- To sign in as a test user the testing emails are numbered 1-4: builtinpublic1+testuser1@gmail.com
+- The password for each is: builtinpublic123
 - Use these test users to try out your code and visualize it.
 
 ### 6. Auth Setup
