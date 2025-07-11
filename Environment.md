@@ -81,7 +81,7 @@ npm run dev
 - The password for each is: builtinpublic123
 - Use these test users to try out your code and visualize it.
 
-### 6. Auth Setup
+### 6. Auth Setup (optional if you want to test out signing in with Google or GitHub)
 #### To enable Google Auth:
 1. Go to your Supabase project
 2. Under Authentication > Providers, enable Google
