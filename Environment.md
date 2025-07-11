@@ -12,7 +12,19 @@ cd BuiltInPublic
 npm install
 ```
 
-### 3. Supabase Local Setup
+### 3. Set up environment variables
+- Create a .env file in the root of the project and add:
+```bash
+NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0
+NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImV4cCI6MTk4MzgxMjk5Nn0.EGIM96RAZx35lJzdJsyH-qQwv8Hdp7fsn3W0YpN81IU
+GITHUB_AUTH_EXTERNAL_CLIENT_ID=123456 #Your Client ID will go here
+GITHUB_AUTH_EXTERNAL_SECRET=123456 #Your github secret goes here
+GOOGLE_AUTH_EXTERNAL_CLIENT_ID=123456 #Your Client ID will go here
+GOOGLE_AUTH_EXTERNAL_SECRET=123456 #Your google secret goes here
+```
+
+### 4. Supabase Local Setup
 
 Running Supabase locally will require the [Supabase CLI](https://supabase.com/docs/guides/local-development?queryGroups=package-manager&package-manager=npm) and [Docker](https://docs.docker.com/engine/install/) installed as prerequisites.
 
@@ -48,18 +60,6 @@ S3 Region: local
 ```
 
 ***NOTE**: The values in the output above only apply to your local instance of Supabase, they may differ on your machine. Never share the anon or service role keys from a production instance.*
-
-### 4. Set up environment variables
-- Create a .env file in the root of the project and add:
-```bash
-NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
-NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0
-NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImV4cCI6MTk4MzgxMjk5Nn0.EGIM96RAZx35lJzdJsyH-qQwv8Hdp7fsn3W0YpN81IU
-GITHUB_AUTH_EXTERNAL_CLIENT_ID=123456 #Your Client ID will go here
-GITHUB_AUTH_EXTERNAL_SECRET=123456 #Your github secret goes here
-GOOGLE_AUTH_EXTERNAL_CLIENT_ID=123456 #Your Client ID will go here
-GOOGLE_AUTH_EXTERNAL_SECRET=123456 #Your google secret goes here
-```
 
 ### 5. Seeding Database
 - To seed the database using npm, run:
