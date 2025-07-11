@@ -10,8 +10,6 @@ cd BuiltInPublic
 
 ```bash
 npm install
-# or
-yarn install
 ```
 
 ### 3. Supabase Local Setup
@@ -67,10 +65,6 @@ GOOGLE_AUTH_EXTERNAL_SECRET=//Your google secret goes here
 - To seed the database using npm, run:
 ```bash
 npm run db:setup
-```
-- For yarn, run:
-```bash
-yarn db:setup
 ```
 
 - Now you can open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
