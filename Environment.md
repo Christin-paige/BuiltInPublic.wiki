@@ -67,6 +67,12 @@ GOOGLE_AUTH_EXTERNAL_SECRET=123456 #Your google secret goes here
 npm run db:setup
 ```
 
+## 6. Run the development server:
+
+```bash
+npm run dev
+```
+
 - Now you can open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
 - And open [http://localhost:54323](http://localhost:54323) with your browser to view the Supabase Dashboard.
 
@@ -116,13 +122,3 @@ With your GitHub application created and registered, and your environment variab
 supabase stop
 supabase start
 ```
-
-### 7. Run the development server:
-
-```bash
-npm run dev
-```
-
-Visiting the login page will allow you to authenticate with GitHub once you've set everything up. After which, you can verify that a user has been created by visiting the Supabase dashboard at `localhost:54323` in your browser.
-
-Select "Table Editor" from the left sidebar, choose the auth schema from the dropdown on the Table Editor screen, and select `users` from the list of tables. You should see that a user has been created with the email you use for GitHub
