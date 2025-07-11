@@ -52,11 +52,11 @@ S3 Region: local
 ***NOTE**: The values in the output above only apply to your local instance of Supabase, they may differ on your machine. Never share the anon or service role keys from a production instance.*
 
 ### 4. Set up environment variables
-- Create a .env.local file in the root of the project and add:
+- Create a .env file in the root of the project and add:
 ```bash
-NEXT_PUBLIC_SUPABASE_URL=your_supabase_url_from_step_3
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key_from_step_3
-NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=your_service_role_key_from_step_3
+NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0
+NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImV4cCI6MTk4MzgxMjk5Nn0.EGIM96RAZx35lJzdJsyH-qQwv8Hdp7fsn3W0YpN81IU
 ```
 
 - Open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
