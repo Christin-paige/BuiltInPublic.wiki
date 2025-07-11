@@ -121,12 +121,6 @@ supabase start
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Visiting the login page will allow you to authenticate with GitHub once you've set everything up. After which, you can verify that a user has been created by visiting the Supabase dashboard at `localhost:54323` in your browser.
