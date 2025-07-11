@@ -59,9 +59,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzd
 NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImV4cCI6MTk4MzgxMjk5Nn0.EGIM96RAZx35lJzdJsyH-qQwv8Hdp7fsn3W0YpN81IU
 ```
 
-- Open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
-- Open [http://localhost:54323](http://localhost:54323) with your browser to view the Supabase Dashboard.
-
 ### 5. Seeding Database
 - To seed the database using npm, run:
 ```bash
@@ -71,6 +68,9 @@ npm run db:setup
 ```bash
 yarn db:setup
 ```
+
+- Now you can open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
+- And open [http://localhost:54323](http://localhost:54323) with your browser to view the Supabase Dashboard.
 
 #### This step is crucial for seeing data and signing in as a test user.
 - To sign in as a test user the testing emails are numbered 1-4: builtinpublic1+testuser1@gmail.com
