@@ -82,7 +82,7 @@ We love when contributors go the extra mile by:
 
 ## 🛡️ Reporting Security Issues
 
-Please do **not** open GitHub issues for anything security-related. Instead, follow our [security policy](./SECURITY.md) to report vulnerabilities responsibly.
+Please do **not** open GitHub issues for anything security-related. Instead, follow our [security policy](SECURITY.md) to report vulnerabilities responsibly.
 
 ---
 
