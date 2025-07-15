@@ -18,6 +18,30 @@
 
 ---
 
+## Run checks locally
+1. Make sure dependencies are installed/up to date
+```
+   npm i
+```
+2. Install husky
+```
+   npm run prepare
+```
+The following checks are performed: 
+
+### pre-commit
+1. Runs gitleaks on the commit
+
+### pre-push
+1. Runs prettier
+3. Runs full gitleaks scan on every commit
+4. Runs semgrep
+5. Commits changes by prettier
+6. Continues the push
+
+Note - pre-push will **not** go through if **any** checks fail
+
+
 ## ✅ Features So Far
 
 - 🔐 Google OAuth login using Supabase Auth
