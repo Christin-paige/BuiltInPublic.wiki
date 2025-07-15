@@ -13,17 +13,23 @@ Whether you're submitting a bug fix, feature, documentation improvement, or help
 3. **Create a new branch** (`git checkout -b my-branch`)
 4. **Make your changes**
 5. **Run this command:**
+
 ```bash
 npx prettier --check .
 ```
+
 **If any files have formatting problems, run:**
+
 ```bash
 npx prettier --write (file names)
 ```
+
 or to fix all of the files that prettier found problems with, run:
+
 ```bash
 npx prettier --write .
 ```
+
 5. **Commit with clear messages**
 6. **Push to your branch**
 7. **Submit a pull request to the `development` branch**

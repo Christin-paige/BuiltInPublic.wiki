@@ -6,10 +6,10 @@ To keep your pull requests clean and passing all CI checks, here’s how to run 
 
 ### ✅ Prettier – Code Formatter
 
-   ```bash
-   npx prettier . --check    # Check for formatting issues
-   npx prettier . --write    # Auto-format your files
-   ```
+```bash
+npx prettier . --check    # Check for formatting issues
+npx prettier . --write    # Auto-format your files
+```
 
 This keeps the codebase clean and consistent.
 
@@ -17,10 +17,10 @@ This keeps the codebase clean and consistent.
 
 ### ✅ ESLint – Code Linting
 
-   ```bash
-   npx eslint .              # Identify code issues
-   npx eslint . --fix        # Fix fixable ones
-   ```
+```bash
+npx eslint .              # Identify code issues
+npx eslint . --fix        # Fix fixable ones
+```
 
 Run this before pushing to make sure your code follows project linting rules.
 
@@ -28,25 +28,28 @@ Run this before pushing to make sure your code follows project linting rules.
 
 ### ✅ Semgrep – Static Analysis
 
-1. **Install Python & pip** (if you don’t already have them)  
-  - **macOS (Homebrew)**  
-     ```bash
-     brew install python
-     ```  
-  - **Ubuntu / Debian**  
-     ```bash
-     sudo apt update && sudo apt install python3 python3-pip
-     ```  
-  - **Windows**  
-     Download & install from [python.org](https://python.org), and be sure to check “Add Python to PATH.”
+1. **Install Python & pip** (if you don’t already have them)
 
-2. **Verify pip**  
+- **macOS (Homebrew)**
+  ```bash
+  brew install python
+  ```
+- **Ubuntu / Debian**
+  ```bash
+  sudo apt update && sudo apt install python3 python3-pip
+  ```
+- **Windows**  
+   Download & install from [python.org](https://python.org), and be sure to check “Add Python to PATH.”
+
+2. **Verify pip**
+
    ```bash
    pip --version
    # e.g. pip 23.x.x from /usr/local/lib/python3.x/site-packages/pip (python 3.x)
    ```
 
 3. **Install Semgrep**
+
    ```bash
    pip install semgrep
    ```
@@ -71,9 +74,9 @@ To avoid committing sensitive info like API keys or tokens:
 1. [Install Gitleaks](https://github.com/gitleaks/gitleaks#installation)
 2. Run this in the project root:
 
-    ```bash
-    gitleaks detect --source . --redact
-    ```
+   ```bash
+   gitleaks detect --source . --redact
+   ```
 
 This helps catch secrets before they hit GitHub.
 
@@ -85,10 +88,10 @@ Dependabot automatically scans for vulnerable dependencies and opens pull reques
 
 If you want to manually check for issues or outdated packages:
 
-   ```bash
-   npm audit
-   npm outdated
-   ```
+```bash
+npm audit
+npm outdated
+```
 
 ---
 
@@ -96,28 +99,28 @@ If you want to manually check for issues or outdated packages:
 
 Contributors only need to run CodeQL locally if you’re developing custom queries or debugging results. Here’s how:
 
-1. **Install the CodeQL CLI**  
-   - **Download** the appropriate CLI archive for your OS from https://github.com/github/codeql-cli-binaries/releases  
-   - **Unpack** it somewhere on your PATH (e.g. `~/tools/codeql` or `C:\tools\codeql`)  
-   - Verify with:  
+1. **Install the CodeQL CLI**
+   - **Download** the appropriate CLI archive for your OS from https://github.com/github/codeql-cli-binaries/releases
+   - **Unpack** it somewhere on your PATH (e.g. `~/tools/codeql` or `C:\tools\codeql`)
+   - Verify with:
      ```bash
      codeql version
      # Should print something like "CodeQL version: 2.x.x"
      ```
 
 2. **Initialize a CodeQL database**  
-   From the root of your repo, run:
+    From the root of your repo, run:
    ```bash
    codeql database create codeql-db \
      --language=javascript \
      --command="npm install && npm run build"
    ```
-`codeql-db` is the folder that will store the analysis database
+   `codeql-db` is the folder that will store the analysis database
 
 The `--command` should be whatever builds your code (e.g. transpiles TS, bundles, etc.)
 
 3. **Run the analysis**
-Once the database is created, execute:
+   Once the database is created, execute:
 
    ```bash
    codeql database analyze codeql-db \
@@ -126,13 +129,13 @@ Once the database is created, execute:
      --output=codeql-results.sarif
    javascript-code-scanning.qls is the built-in query pack for JS/TS
    ```
-`codeql-results.sarif` is the output you can load into GitHub or VS Code
+
+   `codeql-results.sarif` is the output you can load into GitHub or VS Code
 
 4. **View results**
 
-  - GitHub: upload the SARIF file in a PR or Actions run
+- GitHub: upload the SARIF file in a PR or Actions run
 
-  - VS Code: install the [CodeQL extension](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql) and open `codeql-results.sarif`
+- VS Code: install the [CodeQL extension](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql) and open `codeql-results.sarif`
 
-
-*Tip: If you only want to test a single query file, replace `javascript-code-scanning.qls` with the path to your .ql file.*
+_Tip: If you only want to test a single query file, replace `javascript-code-scanning.qls` with the path to your .ql file._

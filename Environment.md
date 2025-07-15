@@ -6,14 +6,17 @@
 git clone https://github.com/Christin-paige/BuiltInPublic.git
 cd BuiltInPublic
 ```
-### 2. Install dependencies 
+
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
 ### 3. Set up environment variables
+
 - Create a .env file in the root of the project and add:
+
 ```bash
 NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
 NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0
@@ -34,11 +37,13 @@ With the Supabase CLI and Docker setup, open a terminal and navigate to the root
 npx supabase start
 ```
 
-***Windows Users:***
+**_Windows Users:_**
 If you are using Docker with WSL2, you may encounter an error starting Supabase with the vector service (related to logging). To avoid this, you can exlude it when starting Supabase since it's not necessary buy running:
+
 ```bash
 npx supabase start --exclude vector
 ```
+
 This will skip the vector logging container, which is not compatible with Docker's socket on Windows/WSL2.
 
 It will take a little time for Supabase to download the required Docker containers on the first run. When it's finished you should see an output like this:
@@ -59,10 +64,12 @@ S3 Region: local
 
 ```
 
-***NOTE**: The values in the output above only apply to your local instance of Supabase, they may differ on your machine. Never share the anon or service role keys from a production instance.*
+**\*NOTE**: The values in the output above only apply to your local instance of Supabase, they may differ on your machine. Never share the anon or service role keys from a production instance.\*
 
 ### 5. Seeding Database
+
 - To seed the database using npm, run:
+
 ```bash
 npm run db:setup
 ```
@@ -77,24 +84,28 @@ npm run dev
 - And open [http://localhost:54323](http://localhost:54323) with your browser to view the Supabase Dashboard.
 
 #### This step is crucial for seeing data and signing in as a test user.
+
 - To sign in as a test user the testing emails are numbered 1-4: builtinpublic1+testuser1@gmail.com
 - The password for each is: builtinpublic123
 - Use these test users to try out your code and visualize it.
 
 ### 6. Auth Setup (optional if you want to test out signing in with Google or GitHub)
+
 #### To enable Google Auth:
+
 1. Go to your Supabase project
 2. Under Authentication > Providers, enable Google
 3. Add your credentials (Client ID & Secret from Google Cloud Console)
 4. Set redirectTo in the supabase.auth.signInWithOAuth() to call your app URL
 
-
 #### Supabase Auth Local Setup
+
 Our current setup supports login via GitHub or Google
 
 Of the two, GitHub is the simplest to setup
 
 ##### GitHub Auth
+
 You'll need to setup an application in your GitHub account to handle GitHub authentication.
 
 Go to Settings -> Developer Settings and select OAuth apps
@@ -118,6 +129,7 @@ GITHUB_AUTH_EXTERNAL_SECRET=// the generated Client secret from the previous ste
 ```
 
 With your GitHub application created and registered, and your environment variables set, we just need to restart your local Supabase instance. Run the following in your terminal
+
 ```bash
 supabase stop
 supabase start
