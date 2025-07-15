@@ -31,13 +31,13 @@ Running Supabase locally will require the [Supabase CLI](https://supabase.com/do
 With the Supabase CLI and Docker setup, open a terminal and navigate to the root of the project. Supabase is configured with the toml file in `/supabase/config.toml` and all that should be required to get it running is to start the local Supabase instance
 
 ```bash
-supabase start
+npx supabase start
 ```
 
 ***Windows Users:***
 If you are using Docker with WSL2, you may encounter an error starting Supabase with the vector service (related to logging). To avoid this, you can exlude it when starting Supabase since it's not necessary buy running:
 ```bash
-supabase start --exclude vector
+npx supabase start --exclude vector
 ```
 This will skip the vector logging container, which is not compatible with Docker's socket on Windows/WSL2.
 
