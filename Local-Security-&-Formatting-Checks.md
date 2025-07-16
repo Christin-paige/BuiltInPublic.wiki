@@ -1,4 +1,4 @@
-## 🧑‍💻 Local Security Checks
+## 🧑‍💻 Local Security Checks 🛡️
 
 ## We have implemented Husky to run a pre-commit hook for Gitleaks, and a pre-push script to run Prettier, Gitleaks, and Semgrep prior to pushing.
 
@@ -19,7 +19,7 @@
 
 ## To run these checks locally without committing or pushing:
 
-### ✅ Prettier – Code Formatter
+### ✅ Prettier – Code Formatter 🧼
 
    ```bash
    npx prettier . --check    # Check for formatting issues
@@ -30,7 +30,7 @@ This keeps the codebase clean and consistent.
 
 ---
 
-### ✅ ESLint – Code Linting
+### ✅ ESLint – Code Linting 🧹
 
    ```bash
    npx eslint .              # Identify code issues
@@ -41,7 +41,7 @@ Run this before pushing to make sure your code follows project linting rules.
 
 ---
 
-### ✅ Semgrep – Static Analysis
+### ✅ Semgrep – Static Analysis ⌨
 
 1. **Install Python & pip** (if you don’t already have them)  
   - **macOS (Homebrew)**  
@@ -79,7 +79,7 @@ Run this before pushing to make sure your code follows project linting rules.
 
 ---
 
-### ✅ Gitleaks – Secret Scanning
+### ✅ Gitleaks – Secret Scanning 🕵️
 
 To avoid committing sensitive info like API keys or tokens:
 
@@ -94,7 +94,7 @@ This helps catch secrets before they hit GitHub.
 
 ---
 
-### 🔒 Dependabot
+### 🔒 Dependabot 🤖
 
 Dependabot automatically scans for vulnerable dependencies and opens pull requests.
 
