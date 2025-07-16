@@ -1,5 +1,7 @@
 ## 🧑‍💻 Local Security Checks
-We have implemented Husky to run a pre-commit hook for Gitleaks, and a pre-push script to run Prettier, Gitleaks, and Semgrep prior to pushing.
+
+## We have implemented Husky to run a pre-commit hook for Gitleaks, and a pre-push script to run Prettier, Gitleaks, and Semgrep prior to pushing.
+
 
 ### 1. Make sure dependencies are installed/up-to-date
    ```bash
