@@ -1,4 +1,10 @@
 ## 🧑‍💻 Local Security Checks
+We have implemented Husky to run a pre-commit hook for Gitleaks, and a pre-push script to run Prettier, Gitleaks, and Semgrep prior to pushing.
+
+**COMING SOON**
+
+
+---
 
 To keep your pull requests clean and passing all CI checks, here’s how to run the same security and formatting tools we use in GitHub Actions — locally:
 
