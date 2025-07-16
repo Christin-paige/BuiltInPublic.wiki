@@ -1,14 +1,21 @@
 ## 🧑‍💻 Local Security Checks
 We have implemented Husky to run a pre-commit hook for Gitleaks, and a pre-push script to run Prettier, Gitleaks, and Semgrep prior to pushing.
 
-**COMING SOON**
+### 1. Make sure dependencies are installed/up-to-date
+   ```bash
+   npm i
+   ```
 
+### 2. Install Husky
+   ```bash
+   npm run prepare
+   ```
 
----
+# Now all local checks will be run automatically when you push your code!
 
-To keep your pull requests clean and passing all CI checks, here’s how to run the same security and formatting tools we use in GitHub Actions — locally:
+----
 
----
+## To run these checks locally without committing or pushing:
 
 ### ✅ Prettier – Code Formatter
 
@@ -78,7 +85,7 @@ To avoid committing sensitive info like API keys or tokens:
 2. Run this in the project root:
 
     ```bash
-    gitleaks detect --source . --redact
+    gitleaks detect --source . --redact --config .gitleaks.toml
     ```
 
 This helps catch secrets before they hit GitHub.
