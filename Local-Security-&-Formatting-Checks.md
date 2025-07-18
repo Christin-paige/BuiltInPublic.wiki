@@ -88,7 +88,7 @@ You can check that the tools are installed with:
 ```bash
 gitleaks --version
 semgrep --version
-prettier --version
+npx prettier --version
 ```
 
 ---
