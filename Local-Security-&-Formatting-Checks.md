@@ -75,8 +75,10 @@ curl -s https://api.github.com/repos/gitleaks/gitleaks/releases/latest | grep "b
 ```
 
 #### Windows
-Download the latest release from:  
-[https://github.com/gitleaks/gitleaks/releases](https://github.com/gitleaks/gitleaks/releases)
+Download the latest release by running this command in Powershell:
+```bash
+scoop install gitleaks
+```
 
 Extract `gitleaks.exe` and add the folder to your **system PATH**.
 
