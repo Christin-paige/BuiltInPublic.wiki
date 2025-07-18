@@ -52,9 +52,9 @@ pip install semgrep
 1. Download & install Python from [python.org](https://www.python.org).
 2. ✅ Be sure to check **"Add Python to PATH"** during installation.
 3. Then open PowerShell or Command Prompt and run:
-   ```bash
-   pip install semgrep
-   ```
+```bash
+pip install semgrep
+```
 
 ---
 
