@@ -43,40 +43,7 @@ Keep your PR focused and descriptive. If you're fixing a bug or adding a feature
 
 ## 🔐 Secure Coding Practices
 
-We care deeply about security and ask that you keep the following principles in mind when contributing:
-
-### Input Validation & Sanitization
-
-- **Character Encoding:**  
-  Always specify and enforce UTF-8 for all input sources to prevent encoding-related attacks.
-
-- **Validation Techniques:**  
-  Use _allow-list validation_ for input—only accept what you expect. Check data types, ranges, and lengths before processing.
-
-- **Sanitize Outputs:**  
-  Escape and sanitize user input when outputting it to the DOM, APIs, command line, or database.
-
-### ⚙️ General Secure Development Practices
-
-- **Secrets Handling:**  
-  Never commit API keys, tokens, or sensitive info. Use `.env` files and ensure `.env` is in `.gitignore`.
-
-- **Avoid Injection:**  
-  Use parameterized queries and avoid string concatenation in SQL or shell commands.
-
-- **Authentication & Authorization:**  
-  If your changes interact with user accounts or permissions, think about least privilege and access control.
-
-- **Log Carefully:**  
-  Don’t log anything sensitive like passwords, tokens, or personally identifiable data.
-
-### 👏🏻 Bonus Points
-
-We love when contributors go the extra mile by:
-
-- Adding unit tests
-- Updating related documentation
-- Leaving inline comments explaining tricky logic
+We care deeply about security and ask that you read over the [Secure Coding Practices Wiki](https://github.com/Christin-paige/BuiltInPublic/wiki/Secure-Coding-Practices) to learn how to contribute with safe code.
 
 ---
 
