@@ -8,8 +8,8 @@ This project uses **Husky** to automate security and formatting checks before co
 ## 🚀 Pre-Push Hook
 - Runs the following before each push:
   - ✅ [Prettier](https://prettier.io/) to auto-format your code
+  - 🧹 [ESLint](https://eslint.org/) to enforce code quality and catch potential issues
   - 🕵️‍♀️ [Gitleaks](https://github.com/gitleaks/gitleaks) to scan for hardcoded secrets
-  - 🧠 [Semgrep](https://semgrep.dev/) to run static analysis for security and code quality
 
 ---
 
@@ -33,37 +33,20 @@ npm run prepare
 
 ---
 
-### 3. Install Semgrep (locally)
-Semgrep is used for static analysis.
+### 3. Install ESLint Locally
+If it's not already installed, run:
 
-#### 💻 macOS (with Homebrew)
-```bash
-brew install python
-pip install semgrep
-```
-
-#### 🐧 Ubuntu / Debian
-```bash
-sudo apt update && sudo apt install python3 python3-pip
-pip install semgrep
-```
-
-#### 🪟 Windows
-1. Download & install Python from [python.org](https://www.python.org).
-2. ✅ Be sure to check **"Add Python to PATH"** during installation.
-3. Then open PowerShell or Command Prompt and run:
-```bash
-pip install semgrep
-```
+   ```bash
+   npm install eslint --save-dev
+   ```
 
 ---
 
 ### 4. Install Gitleaks (locally)
 Follow instructions based on your OS from the official docs:  
-➡️ [https://github.com/gitleaks/gitleaks#installation](https://github.com/gitleaks/gitleaks#installation)
+➡️ [https://github.com/gitleaks/gitleaks#installation](https://github.com/gitleaks/gitleaks#installation) \
 
 Common options:
-
 #### macOS (Homebrew)
 ```bash
 brew install gitleaks
@@ -87,8 +70,8 @@ You can check that the tools are installed with:
 
 ```bash
 gitleaks --version
-semgrep --version
 npx prettier --version
+npx eslint --version
 ```
 
 ---
@@ -99,7 +82,7 @@ Now every time you commit or push, these tools will automatically run and help e
 
 If anything fails:
 - You’ll see the errors in your terminal.
-- Secrets, insecure patterns, or style issues must be resolved before the push succeeds.
+- Secrets or style issues must be resolved before the push succeeds.
 
 ---
 
@@ -112,8 +95,8 @@ If anything fails:
 ### ✅ Prettier – Code Formatter 🧼
 
    ```bash
-   npx prettier . --check    # Check for formatting issues
-   npx prettier . --write    # Auto-format your files
+   npx prettier --config .prettierrc.yml --check .   # Check for formatting issues using the repo's config file
+   npx prettier --config .prettierrc.yml --write .    # Auto-format your files using the repo's config file
    ```
 
 This keeps the codebase clean and consistent.
