@@ -4,4 +4,5 @@
 * [[Contributors|Contributors]]
 * [[Environment Setup|Environment]]
 * [[ Local Security & Formatting Checks|Local Security & Formatting Checks]]
+* [[Secure Coding Guidelines|Secure Coding Practices]]
 * [[Working with Supabase and React Query|ReactQueryAndSupabase]]
