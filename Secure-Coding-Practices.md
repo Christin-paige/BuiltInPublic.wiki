@@ -23,7 +23,7 @@ Avoid interpreting user input as code. Use strict parsing or JSON-safe methods.
 const result = JSON.parse(userInput);
 ```
 
-> 📚 [OWASP eval() Risks](https://owasp.org/www-community/attacks/JavaScript_eval/)
+> 📚 [OWASP eval() Risks](https://owasp.org/www-community/attacks/Code_Injection)
 
 ---
 
@@ -39,7 +39,7 @@ const result = JSON.parse(userInput);
 **Safe Alternative:**
 Avoid `dangerouslySetInnerHTML` or sanitize input using libraries like DOMPurify.
 
-> 📚 [OWASP XSS Prevention](https://owasp.org/www-community/xss)
+> 📚 [OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
 
 ---
 
