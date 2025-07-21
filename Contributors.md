@@ -38,7 +38,7 @@ Keep your PR focused and descriptive. If you're fixing a bug or adding a feature
 - Break large features into small, reviewable chunks
 - Remove commented-out code and unrelated changes
 - Write meaningful commit messages (e.g., `fix: sanitize user input in form`)
-- Use PascalCase for component naming conventions (eg. "BuiltInPublic")
+- Use **PascalCase** for component naming conventions (eg. "BuiltInPublic")
 
 ---
 
