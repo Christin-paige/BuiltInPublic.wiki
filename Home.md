@@ -8,7 +8,7 @@
 
  Category                  | Technologies                                                                                                                                                                                         |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Frontend**              | [Next.js](https://nextjs.org/), [TypeScript](https://www.typescriptlang.org/), [Tailwind CSS](https://tailwindcss.com/), [Radix UI](https://www.radix-ui.com/), [ShadCN](https://ui.shadcn.com/)     |
+| **Frontend**              | [Next.js](https://nextjs.org/), [TypeScript](https://www.typescriptlang.org/), [Tailwind CSS](https://tailwindcss.com/), [Radix UI](https://www.radix-ui.com/), [ShadCN](https://ui.shadcn.com/), [TanStack Query](https://tanstack.com/query/v5/docs/framework/react/overview)     |
 | **Backend**               | [Supabase](https://supabase.com/)                                                                                                                                                                    |
 | **Auth**                  | [Supabase Auth](https://supabase.com/auth)                                                                                                                                                           |
 | **Database**              | [PostgreSQL](https://www.postgresql.org/) (via [Supabase](https://supabase.com/database))                                                                                                            |
