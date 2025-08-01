@@ -94,7 +94,6 @@ Sanitize and validate all inputs, and use parameterized APIs.
 
 ## 📌 References
 
-- [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices/)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
 - [Next.js Security Docs](https://nextjs.org/docs/advanced-features/security)
 
