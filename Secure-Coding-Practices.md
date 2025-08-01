@@ -1,6 +1,9 @@
-# 🔒 Secure Coding Guidelines
+# 🔒 Secure Coding Practices
 
-These guidelines help ensure code quality, prevent vulnerabilities, and support secure-by-design development in our TypeScript, React, and Next.js project.
+These practices help ensure code quality, prevent vulnerabilities, and support secure-by-design development in our TypeScript, React, and Next.js project.
+
+Here is a great OWASP resource with checklists covering things that should be checked for different use cases.
+[OWASP Checklists for Secure Coding](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/stable-en/02-checklist/)
 
 ---
 
