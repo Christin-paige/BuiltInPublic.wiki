@@ -90,7 +90,7 @@ If anything fails:
 
 ----
 
-## To run these checks locally without committing or pushing:
+## *(OPTIONAL!)* To run these checks locally without committing or pushing:
 
 ### ✅ Prettier – Code Formatter 🧼
 
