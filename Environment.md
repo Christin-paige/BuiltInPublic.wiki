@@ -1,18 +1,18 @@
 # Setting up your environment
 
-### 1. Clone the repo
+## 1. Clone the repo
 
 ```bash
 git clone https://github.com/Christin-paige/BuiltInPublic.git
 cd BuiltInPublic
 ```
-### 2. Install dependencies 
+## 2. Install dependencies 
 
 ```bash
 npm install
 ```
 
-### 3. Set up environment variables
+## 3. Set up environment variables
 - Create a .env file in the root of the project and add:
 ```bash
 NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
@@ -24,7 +24,7 @@ GOOGLE_AUTH_EXTERNAL_CLIENT_ID=123456 #Your Client ID will go here
 GOOGLE_AUTH_EXTERNAL_SECRET=123456 #Your google secret goes here
 ```
 
-### 4. Supabase Local Setup
+## 4. Supabase Local Setup
 
 Running Supabase locally will require the [Supabase CLI](https://supabase.com/docs/guides/local-development?queryGroups=package-manager&package-manager=npm) and [Docker](https://docs.docker.com/engine/install/) installed as prerequisites.
 
@@ -61,7 +61,7 @@ S3 Region: local
 
 ***NOTE**: The values in the output above only apply to your local instance of Supabase, they may differ on your machine. Never share the anon or service role keys from a production instance.*
 
-### 5. Seeding Database
+## 5. Seeding Database
 - To seed the database using npm, run:
 ```bash
 npm run db:setup
@@ -81,7 +81,7 @@ npm run dev
 - The password for each is: builtinpublic123
 - Use these test users to try out your code and visualize it.
 
-### 6. Auth Setup (optional if you want to test out signing in with Google or GitHub)
+## 7. Auth Setup (optional if you want to test out signing in with Google or GitHub)
 #### To enable Google Auth:
 1. Go to your Supabase project
 2. Under Authentication > Providers, enable Google
