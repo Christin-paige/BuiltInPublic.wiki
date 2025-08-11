@@ -79,6 +79,12 @@ fetch(`/api/data?user=${userInput}`);
 **Safe Alternative:**
 Sanitize and validate all inputs, and use parameterized APIs.
 
+```ts
+// ✅ Secure
+const safeUser = encodeURIComponent(userInput);
+fetch(`/api/data?user=${safeUser}`);
+```
+
 > 📚 [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)
 
 ---
@@ -98,4 +104,52 @@ Sanitize and validate all inputs, and use parameterized APIs.
 - [Next.js Security Docs](https://nextjs.org/docs/advanced-features/security)
 
 ---
+# 🍽️ Hungry for more security knowledge? SEE BELOW!
+---
+# Additional Guidelines
 
+## 1. Authentication & Authorization Checks
+- Always verify user identity server-side before returning sensitive data.
+
+- Don’t rely solely on client-side checks like if (user.role === 'admin') — these can be bypassed.
+
+- Use Supabase RLS policies or equivalent server-side access control.
+
+## 2. Dependency Security
+- Run npm audit and review results before merging.
+
+- Avoid adding packages with low weekly downloads, poor maintenance, or unresolved security issues.
+
+- Only import what you need (tree-shake imports) to reduce attack surface.
+
+
+## 3. API & Data Handling
+- Never expose private API endpoints to the client — wrap them with server-side API routes when needed.
+
+- Use schema validation (e.g., Zod) on all incoming requests to the backend or API routes.
+
+- Avoid sending sensitive data to the frontend unless absolutely required.
+
+## 4. File Upload Safety
+- Validate file type, size, and content server-side.
+
+- Store uploaded files outside of the web root if possible.
+
+- For Supabase storage, enforce signed URLs with expiration.
+
+## 5. Environment Variable Hygiene
+- Never log secrets or sensitive environment variables.
+
+- Keep .env files out of source control (.gitignore).
+
+- Use separate env files for development, staging, and production.
+
+## 6. Secure Redirects & Navigation
+- Validate redirect URLs — prevent open redirects by whitelisting allowed domains.
+
+- Avoid window.location with unvalidated user input.
+
+## 7. Logging & Error Handling
+- Don’t expose stack traces in production, use generic error messages for users.
+
+- Log security-relevant events (failed logins, permission denials) server-side for monitoring.
