@@ -1,5 +1,5 @@
 # 🔒 Secure Coding Practices
-
+### Updated 8/10/25
 These practices help ensure code quality, prevent vulnerabilities, and support secure-by-design development in our TypeScript, React, and Next.js project.
 
 Here is a great OWASP resource with checklists covering things that should be checked for different use cases.
@@ -41,6 +41,11 @@ const result = JSON.parse(userInput);
 
 **Safe Alternative:**
 Avoid `dangerouslySetInnerHTML` or sanitize input using libraries like DOMPurify.
+
+```tsx
+// ✅ Secure
+<div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(userInput) }} />
+```
 
 > 📚 [OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
 
