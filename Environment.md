@@ -77,9 +77,19 @@ npm run dev
 - And open [http://localhost:54323](http://localhost:54323) with your browser to view the Supabase Dashboard.
 
 #### This step is crucial for seeing data and signing in as a test user.
-- To sign in as a test user the testing emails are numbered 1-4: builtinpublic1+testuser1@gmail.com
-- The password for each is: builtinpublic123
-- Use these test users to try out your code and visualize it.
+- **Email:** builtinpublic1+testuser1@gmail.com  
+  **Password:** builtinpublic123  
+
+- **Email:** builtinpublic1+testuser2@gmail.com  
+  **Password:** builtinpublic123  
+
+- **Email:** builtinpublic1+testuser3@gmail.com  
+  **Password:** builtinpublic123  
+
+- **Email:** builtinpublic1+testuser4@gmail.com  
+  **Password:** builtinpublic123  
+
+These accounts let you sign in as test users to try out the code and visualize the data.
 
 ## 7. Auth Setup (optional if you want to test out signing in with Google or GitHub)
 #### To enable Google Auth:
