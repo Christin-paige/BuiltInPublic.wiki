@@ -5,5 +5,6 @@
 * [[Environment Setup|Environment]]
 * [[ Local Security & Formatting Checks|Local Security & Formatting Checks]]
 * [[Secure Coding Practices|Secure Coding Practices]]
+* * [[Commit Signing with SSH|Commit Signing with SSH]]
 * [[Working with Supabase and React Query|ReactQueryAndSupabase]]
 * * [[The Base Repository|BaseRepository]]
