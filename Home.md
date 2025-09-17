@@ -14,7 +14,7 @@
 | **Database**              | [PostgreSQL](https://www.postgresql.org/) (via [Supabase](https://supabase.com/database))                                                                                                            |
 | **Deployment**            | [Vercel](https://vercel.com/)                                                                                                                                                                        |
 | **Linting & Formatting:** | [ESLint](https://eslint.org/), [Prettier](https://prettier.io/)                                                                                                                                      |
-| **Testing**               | [Vitest](https://vitest.dev/), [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/), [TanStack Query](https://tanstack.com/query/v5/docs/framework/react/overview)
+| **Testing**               | [Vitest](https://vitest.dev/), [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
 
 ---
 
