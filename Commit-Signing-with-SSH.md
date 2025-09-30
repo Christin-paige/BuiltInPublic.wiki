@@ -102,6 +102,8 @@ git config user.name
 
 Also after a commit you can verify the `*Signing Key*` looks correct by running this command
 
+Run:
+
 ```bash
 git log --show-signature -1
 
