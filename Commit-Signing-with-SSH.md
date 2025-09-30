@@ -100,6 +100,17 @@ git config user.email
 git config user.name
 ```
 
+Also after a commit you can verify the `*Signing Key*` looks correct by running this command
+
+```bash
+git log --show-signature -1
+
+Good "git" signature for <email> with ED25519 key <Key value here>
+Author: Your Name <you@me.com>
+Date:   Tue Sep 30 09:47:27 2025 -0400
+
+```
+
 **Ensure they match your GitHub account**
 
 Repo overrides global config?
@@ -110,6 +121,8 @@ git config --unset gpg.format
 ```bash
 git config --unset gpg.x509.program
 ```
+
+
 
 to clear old Sigstore/GPG settings.
 
