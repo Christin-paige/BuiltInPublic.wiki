@@ -21,11 +21,11 @@
 ## Run checks locally
 1. Make sure dependencies are installed/up to date
 ```
-   npm i
+   pnpm i
 ```
 2. Install husky
 ```
-   npm run prepare
+   pnpm run prepare
 ```
 The following checks are performed: 
 
