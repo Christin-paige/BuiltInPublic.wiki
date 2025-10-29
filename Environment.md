@@ -9,7 +9,7 @@ cd BuiltInPublic
 ## 2. Install dependencies 
 
 ```bash
-npm install
+pnpm install
 ```
 
 ## 3. Set up environment variables
@@ -31,7 +31,7 @@ Running Supabase locally will require the [Supabase CLI](https://supabase.com/do
 With the Supabase CLI and Docker setup, open a terminal and navigate to the root of the project. Supabase is configured with the toml file in `/supabase/config.toml` and all that should be required to get it running is to start the local Supabase instance
 
 ```bash
-npx supabase start
+pnpm supabase start
 ```
 
 ***Linux Users:***
@@ -40,7 +40,7 @@ You may need to uninstall Docker Engine and instead use Docker Desktop if you ar
 ***Windows Users:***
 If you are using Docker with WSL2, you may encounter an error starting Supabase with the vector service (related to logging). To avoid this, you can exlude it when starting Supabase since it's not necessary buy running:
 ```bash
-npx supabase start --exclude vector
+pnpm supabase start --exclude vector
 ```
 This will skip the vector logging container, which is not compatible with Docker's socket on Windows/WSL2.
 
@@ -67,13 +67,13 @@ S3 Region: local
 ## 5. Seeding Database
 - To seed the database using npm, run:
 ```bash
-npm run db:setup
+pnpm run db:setup
 ```
 
 ## 6. Run the development server:
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 - Now you can open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
