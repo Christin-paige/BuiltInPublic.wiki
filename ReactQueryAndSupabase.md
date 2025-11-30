@@ -1,4 +1,4 @@
-# Working Working with React Query and Supabase
+# Working with React Query and Supabase
 
 ## Introduction
 
